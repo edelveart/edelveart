@@ -19,9 +19,6 @@ I currently develop **modular_forms** (inspired by SageMath and LMFDB) and **ts-
 
 I have published an article indexed in Scopus on Mathematical Music Theory, contribute to OEIS [A40225](https://oeis.org/A402225) and open-source projects, and teach postgraduate courses.
 
-![](https://github-readme-stats.vercel.app/api?username=edelveart&theme=github_dark_dimmed&hide_border=false&include_all_commits=false&count_private=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=edelveart&theme=github_dark_dimmed&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
 ### Connect with me 🌐 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/edgararmandodelgadovega) [![Personal Website]( https://img.shields.io/badge/Personal%20Website-191970?style=for-the-badge)](https://edelveart.github.io/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@edelve_math_code)
