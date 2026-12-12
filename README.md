@@ -44,7 +44,7 @@
     </a>
     .
   </p>
-  <p class="mb-4">
+<p class="mb-4">
     I have served as a
     <a
       id="cy-effective-orcid-url"
@@ -63,17 +63,26 @@
       rel="noopener"
     >
       Scopus-indexed article
-    </a>{" "}
-    on Mathematical Music Theory, contribute to
+    </a>
+    on Mathematical Music Theory, contribute to OEIS (
     <a
-      href="https://oeis.org/A402225"
+      href="https://oeis.org/search?q=author:edgar+delgado+vega"
       target="_blank"
       class={LINKS_TO}
-      rel="noopener"
+      rel="noopener noreferrer"
     >
-      OEIS
+      sequences
     </a>
-    and open-source projects, and teach postgraduate courses.
+    ,
+    <a
+      href="https://oeis.org/search?q=formula:edgar+delgado+vega"
+      target="_blank"
+      class={LINKS_TO}
+      rel="noopener noreferrer"
+    >
+      formulas
+    </a>
+    ) and open-source projects, and teach postgraduate courses.
   </p>
   
 > [**My research blog EN/ES**](https://edelveart.github.io/blog/)
