@@ -9,15 +9,74 @@
   <img src="https://github.com/user-attachments/assets/6be5ef69-0d26-4d17-902a-d9634166cba6" width="412"/>
 </p> 
 
-> [**My research blog EN/ES**](https://edelveart.github.io/blog/)
-
 ### About me
 
-I develop creative systems that integrate mathematical structures with computational tools for live coders, musicians, and curious minds.
-
-I currently develop **modular_forms** (inspired by SageMath and LMFDB) and **ts-tonnetz**, packages for real-time algorithmic composition. My libraries for generating **figurate numbers** have surpassed **30,000** downloads.
-
-I have published an article indexed in Scopus on Mathematical Music Theory, contribute to OEIS [A40225](https://oeis.org/A402225) and open-source projects, and teach postgraduate courses.
+ <p class="mb-4">
+    I build creative systems to explore math, computation, and music through
+    analogies. I ask myself questions out loud and think in arrows. My
+    <a href="/blog/" rel="noopener noreferrer" class={LINKS_TO}>
+      notes
+    </a>
+    are a percolation of these ideas.
+  </p>
+  <p class="mb-4">
+    Among my libraries are
+    <a
+      href="https://rubygems.org/gems/modular_forms"
+      target="_blank"
+      rel="noopener"
+      class={LINKS_TO}
+    >
+      modular_forms
+    </a>
+    (inspired by SageMath and LMFDB),
+    <a id="projects" href={routeEnglish.projects} rel="noopener" class={LINKS_TO}>
+      multidimensional figurate numbers
+    </a>
+    with over <strong class="font-normal"> 30,000 downloads</strong>, and
+    <a
+      href="https://topos.live/#ziffers_tonnetz"
+      target="_blank"
+      rel="noopener"
+      class={LINKS_TO}
+    >
+      ts-tonnetz
+    </a>
+    .
+  </p>
+  <p class="mb-4">
+    I have served as a
+    <a
+      id="cy-effective-orcid-url"
+      class={LINKS_TO}
+      href="https://orcid.org/0000-0002-9672-9087"
+      target="orcid.widget"
+      rel="me noopener noreferrer"
+    >
+      peer reviewer
+    </a>
+    for <em>The European Physical Journal Special Topics</em>, published a
+    <a
+      href="https://link.springer.com/chapter/10.1007/978-3-031-07015-0_30"
+      target="_blank"
+      class={LINKS_TO}
+      rel="noopener"
+    >
+      Scopus-indexed article
+    </a>{" "}
+    on Mathematical Music Theory, contribute to
+    <a
+      href="https://oeis.org/A402225"
+      target="_blank"
+      class={LINKS_TO}
+      rel="noopener"
+    >
+      OEIS
+    </a>
+    and open-source projects, and teach postgraduate courses.
+  </p>
+  
+> [**My research blog EN/ES**](https://edelveart.github.io/blog/)
 
 ### Connect with me 🌐 
 
