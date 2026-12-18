@@ -14,7 +14,7 @@
  <p class="mb-4">
     I build creative systems to explore math, computation, and music through
     analogies. I ask myself questions out loud and think in arrows. My
-    <a href="/blog/" rel="noopener noreferrer" class={LINKS_TO}>
+    <a href="https://edelveart.github.io/blog/" rel="noopener noreferrer" class={LINKS_TO}>
       notes
     </a>
     are a percolation of these ideas.
@@ -30,7 +30,7 @@
       modular_forms
     </a>
     (inspired by SageMath and LMFDB),
-    <a id="projects" href={routeEnglish.projects} rel="noopener" class={LINKS_TO}>
+    <a id="projects" href="https://edelveart.github.io/projects/" rel="noopener" class={LINKS_TO}>
       multidimensional figurate numbers
     </a>
     with over <strong class="font-normal"> 30,000 downloads</strong>, and
