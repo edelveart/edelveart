@@ -6,7 +6,7 @@
   Lecturer in Master's in Musicology :musical_score:
 </h4>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6be5ef69-0d26-4d17-902a-d9634166cba6" width="412"/>
+  <img width="720" alt="imagen" src="https://github.com/user-attachments/assets/4c9890f7-e4c6-4266-aba7-190de4dfee0f" />
 </p> 
 
 ### About me
