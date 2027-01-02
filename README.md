@@ -12,7 +12,7 @@
 ### About me
 
  <p class="mb-4">
-    I build creative systems to explore math, computation, and music through
+    I build creative systems to integrate math, computation, and music through
     analogies. I ask myself questions out loud and think in arrows. My
     <a href="https://edelveart.github.io/blog/" rel="noopener noreferrer" class={LINKS_TO}>
       notes
